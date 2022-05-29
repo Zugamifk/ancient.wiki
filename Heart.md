@@ -1,6 +1,6 @@
 The heart is part of the circulatory and respiratory systems. 
 
-It is not connected to the nervous system.
+It is not connected to the nervous system. _The sympathetic and parasympathetic nerves control heart rate and would be connected tot he brain stem._
 
 The heart models its pacemaker cells and pumping rhythm. The healthy rest BPM range is 60-100.
 
