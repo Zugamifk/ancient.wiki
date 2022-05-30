@@ -1,4 +1,19 @@
-#  Prefer components over inheritance
+# Summery
+* Avoid events and callbacks
+* Composition over inheritance
+* Use immutable types
+* Keep Unity code in a single assembly
+* Keep data and ScriptableObjects in a single assembly
+* Keep state model in a single assembly
+* Encapsulate state changing actions using the Command pattern
+* Prefer instantiable behaviour classes over singletons
+* Do not cache states outside the ViewModel;
+* Use singletons to reference Unity engine behaviours - game loop lifecycle, assetdatabase, Application etc.
+* Encapsulate complex behaviours in separate assemblies with minimal public interfaces.
+* All strings should be public consts in an easily accessible shared assembly
+
+# Main Ideas
+##  Prefer components over inheritance
 * https://stackoverflow.com/questions/49002/prefer-composition-over-inheritance
 
 Composition is an architectural pattern where shared behaviours are encapsulated in types with the sole function of handling that behaviour.
