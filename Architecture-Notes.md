@@ -1,4 +1,4 @@
-# Summery
+# Summary
 * Avoid events and callbacks
 * Composition over inheritance
 * Use immutable types
