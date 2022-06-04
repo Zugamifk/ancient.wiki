@@ -24,4 +24,12 @@ The flowers [have a meaning](https://en.wikipedia.org/wiki/Language_of_flowers) 
 
 One day, the girl disappears. A wealthy patron, and avatar of the soul of the city, has taken her into his home to work for him as an artist. If their relationship is good, they will become partners and possibly marry. She will become famous and will have an influence on the iconography of the city. If the conversation has gone poorly, she will be kept hidden and forced work as a servant, unable to work with flowers. She will eventually die or disappear from the city.
 
-After she stops selling flowers, a patch of flowers will begin to grow near where she used to sell. The type of flowers growing will symbolize her level of success with the city. By interacting with her and buying flowers before she disappears, she builds a bond with the character. The player's or relationship with the city will influence her own level of success in this story.
+After she stops selling flowers, a patch of flowers will begin to grow near where she used to sell. The type of flowers growing will symbolize her level of success with the city. By interacting with her and buying flowers before she disappears, she builds a bond with the character. The player's relationship with the city will influence her own level of success in this story.
+
+## The Miller's Son
+On the outskirt of the city is a pond with a river flowing in and out of it. At the outlet is an old water mill run by an old miller and his son.
+The miller has just died of a crippling illness and the son is now running the mill on his own, or so it seems. However the mill seems more productive than ever and the son, despite being a young boy, seems confident and able to work business with the local farmers. So much so that the farmers have become disgruntled, feeling cheated by the boy who has managed to grow a small fortune through his business.
+
+In reality, the father is not entirely dead. He has found a way to trap his son's soul in a small figurine kept in the mill, and has taken his son's body for himself. The figure sits in the center of the mill, and the son is able to see everything that happens in the mill. The presence of the figurine is important, as the father's bond to his son's body will be lost without it.
+
+In order to free the son, the father must be kept from the figure for a certain length of time. When the father's soul has left the body, the body will collapse as though dead. When it is brought back in sight of the figurine, the son's soul will be restored and the son will be able to share everything he has seen, including whatever cursed means his father used to steal his son's body.
