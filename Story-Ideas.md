@@ -33,3 +33,13 @@ The miller has just died of a crippling illness and the son is now running the m
 In reality, the father is not entirely dead. He has found a way to trap his son's soul in a small figurine kept in the mill, and has taken his son's body for himself. The figure sits in the center of the mill, and the son is able to see everything that happens in the mill. The presence of the figurine is important, as the father's bond to his son's body will be lost without it.
 
 In order to free the son, the father must be kept from the figure for a certain length of time. When the father's soul has left the body, the body will collapse as though dead. When it is brought back in sight of the figurine, the son's soul will be restored and the son will be able to share everything he has seen, including whatever cursed means his father used to steal his son's body.
+
+## A Humble Request
+A powerful spirit roams the city in various disguises. He never gives his name, and only appears to test the player in various ways. While there's no right or wrong answer to his tests, the player's decision will affect the outcome drastically.
+
+## The Empty Tomb
+In the city graveyard is a crypt, where notable historical figures of the city are supposedly entombed. The crypt contains several sarcophagi, but one of them is empty. The owner's body was never recovered and it is only assumed that he is dead as it has been hundreds of years since his supposed death.
+
+However, it is said that he is still alive, and comes to visit the crypt to pay his respects to the other dead.
+
+The man has been traveling in other realms where time moves differently, and he has barely aged in this time. He briefly comes to visit the city from time to time. If the player is able to contact him he will give the player a means of communicating with him when he is away. He can be a useful contact for gaining information about spirits and the nature of certain magics.
