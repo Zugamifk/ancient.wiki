@@ -1,0 +1,1 @@
+Ulsheskeil is a city located in the center of the kingdom. It is the second largest city in the western kingdom, a new land settled by refugees from wars in the east. Ulsheskeil is built on and surrounding a large butte, with the main city on the west and south sides. Ulsheskeil Castle is built on top of the butte, with a noble quarter built up along the side. 
