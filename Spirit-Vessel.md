@@ -1,4 +1,4 @@
-The spirit vessel is a jar etched with runes. It contains the essense of spirits captured in betteries which can be added to the vessel. 
+The spirit vessel is a jar etched with runes. It contains the essense of spirits captured in batteries which can be added to the vessel. 
 
 The vessel seals the spirits inside an extradimensional space they can't escape, unless they find the portal which is set through special settings in the vessel itself.
 
