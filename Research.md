@@ -4,4 +4,8 @@
 * Some words may be in another language and need to be translated first.
 * Known words are kept in the Notebook.
 * Word translations are kept in the Notebook.
+* Dates can also be created using this mechanic
+* Research words may have an automatic definition already given, which will appear with its entry
+* Players may add their own notes to research words
+* When research words appear in writings, they can be hovered over to show their definitions and player notes
 
