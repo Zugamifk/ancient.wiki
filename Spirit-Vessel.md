@@ -16,3 +16,16 @@ The jar stores a level of seal strength which the spirits will try to overcome. 
 As long as spirits are contained in the vessel, they generate energy which can be tapped and used for other tasks. This is the main overall gain. More and more powerful spirits in the jar generate more energy, but require more powerful seals to contain reliably.
 
 Spirits escaping will have dire consequences for the city and shoudl drive a lot of the narrative in the stories.
+
+### Leveling
+* A new skill is gained every level. 
+* Some skill add new skills to the pool of skills
+* 3-7 skill choices every level
+* Players build "decks" of the skills they want for a build. Decks define the skill pool.
+* New skills are unlocked by completing achievements. This is the main story reward
+* Players start with several "root" skills that define a tree of skills. Skills can have required previous skills from different trees, merging trees to create new ones.
+* Rather than rarity, powerful skills should be rewards for hard challenges.
+* Most powerful skills appear high on the skill tree, requiring many previous skills. It should be common that a deck is based around 1-2 of the most powerful skills.
+
+### Skill Types
+
