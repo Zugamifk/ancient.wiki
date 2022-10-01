@@ -28,4 +28,18 @@ Spirits escaping will have dire consequences for the city and shoudl drive a lot
 * Most powerful skills appear high on the skill tree, requiring many previous skills. It should be common that a deck is based around 1-2 of the most powerful skills.
 
 ### Skill Types
+#### Basic Skills
+By basic skills, meaning skills that are always available and can be considered useful in most/all circumstances.
+Should be avoided if possible:
+* Create a standard baseline for the game that limits creative possibilities.
+* Requires other skills in the skill tree with similar mechanics to be an upgrade to be worth adding, otherwise the skill becomes a waste of space. _Is it useful as a path to a higher skill to avoid redundancy in the pool?_ Probably not, this is not interesting.
+* Lacks flavor, as they are meant to be thematically neutral to fit into most circumstances
 
+#### Experience Bonus
+This will be a skill that's in every deck and could be considered similar to power/land grab in a TCG. This is a boring mechanic that waters down the game. If this will be included, it should be provided in a way that can synergize with other mechanics.
+**Avoid**
+Small incremental upgrades to experience gain such as _5% increased experience gain_
+
+**Try**
+* Large one time bonus
+* A continuous 
